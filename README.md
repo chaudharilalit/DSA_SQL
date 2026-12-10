@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/chaudharilalit/DSA_SQL/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0063-unique-paths-ii](https://github.com/chaudharilalit/DSA_SQL/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/chaudharilalit/DSA_SQL/tree/master/0064-minimum-path-sum) |
+| [0075-sort-colors](https://github.com/chaudharilalit/DSA_SQL/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/chaudharilalit/DSA_SQL/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/chaudharilalit/DSA_SQL/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/chaudharilalit/DSA_SQL/tree/master/0189-rotate-array) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/chaudharilalit/DSA_SQL/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/chaudharilalit/DSA_SQL/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/chaudharilalit/DSA_SQL/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/chaudharilalit/DSA_SQL/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/chaudharilalit/DSA_SQL/tree/master/0189-rotate-array) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/chaudharilalit/DSA_SQL/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/chaudharilalit/DSA_SQL/tree/master/0169-majority-element) |
 | [0594-longest-harmonious-subsequence](https://github.com/chaudharilalit/DSA_SQL/tree/master/0594-longest-harmonious-subsequence) |
 | [3024-type-of-triangle](https://github.com/chaudharilalit/DSA_SQL/tree/master/3024-type-of-triangle) |
@@ -192,4 +195,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/chaudharilalit/DSA_SQL/tree/master/0169-majority-element) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/chaudharilalit/DSA_SQL/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/chaudharilalit/DSA_SQL/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
