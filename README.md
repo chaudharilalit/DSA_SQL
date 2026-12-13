@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/chaudharilalit/DSA_SQL/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/chaudharilalit/DSA_SQL/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/chaudharilalit/DSA_SQL/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/chaudharilalit/DSA_SQL/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/chaudharilalit/DSA_SQL/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/chaudharilalit/DSA_SQL/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3024-type-of-triangle](https://github.com/chaudharilalit/DSA_SQL/tree/master/3024-type-of-triangle) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/chaudharilalit/DSA_SQL/tree/master/0594-longest-harmonious-subsequence) |
 | [0771-jewels-and-stones](https://github.com/chaudharilalit/DSA_SQL/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/chaudharilalit/DSA_SQL/tree/master/1189-maximum-number-of-balloons) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/chaudharilalit/DSA_SQL/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/chaudharilalit/DSA_SQL/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/chaudharilalit/DSA_SQL/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/chaudharilalit/DSA_SQL/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/chaudharilalit/DSA_SQL/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/chaudharilalit/DSA_SQL/tree/master/0064-minimum-path-sum) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/chaudharilalit/DSA_SQL/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Number Theory
 |  |
 | ------- |
