@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/chaudharilalit/DSA_SQL/tree/master/1004-max-consecutive-ones-iii) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/chaudharilalit/DSA_SQL/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/chaudharilalit/DSA_SQL/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1894-find-the-student-that-will-replace-the-chalk](https://github.com/chaudharilalit/DSA_SQL/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/chaudharilalit/DSA_SQL/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/chaudharilalit/DSA_SQL/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/chaudharilalit/DSA_SQL/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/chaudharilalit/DSA_SQL/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/chaudharilalit/DSA_SQL/tree/master/0287-find-the-duplicate-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/chaudharilalit/DSA_SQL/tree/master/1004-max-consecutive-ones-iii) |
+| [1894-find-the-student-that-will-replace-the-chalk](https://github.com/chaudharilalit/DSA_SQL/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 ## Hash Table
 |  |
 | ------- |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/chaudharilalit/DSA_SQL/tree/master/0258-add-digits) |
+| [1894-find-the-student-that-will-replace-the-chalk](https://github.com/chaudharilalit/DSA_SQL/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/chaudharilalit/DSA_SQL/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2810-faulty-keyboard](https://github.com/chaudharilalit/DSA_SQL/tree/master/2810-faulty-keyboard) |
 | [3360-stone-removal-game](https://github.com/chaudharilalit/DSA_SQL/tree/master/3360-stone-removal-game) |
@@ -152,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/chaudharilalit/DSA_SQL/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/chaudharilalit/DSA_SQL/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/chaudharilalit/DSA_SQL/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1894-find-the-student-that-will-replace-the-chalk](https://github.com/chaudharilalit/DSA_SQL/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 ## Recursion
 |  |
 | ------- |
