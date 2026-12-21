@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/chaudharilalit/DSA_SQL/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/chaudharilalit/DSA_SQL/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/chaudharilalit/DSA_SQL/tree/master/0383-ransom-note) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/chaudharilalit/DSA_SQL/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/chaudharilalit/DSA_SQL/tree/master/0560-subarray-sum-equals-k) |
 | [0594-longest-harmonious-subsequence](https://github.com/chaudharilalit/DSA_SQL/tree/master/0594-longest-harmonious-subsequence) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/chaudharilalit/DSA_SQL/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0125-valid-palindrome](https://github.com/chaudharilalit/DSA_SQL/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/chaudharilalit/DSA_SQL/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/chaudharilalit/DSA_SQL/tree/master/0383-ransom-note) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/chaudharilalit/DSA_SQL/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0647-palindromic-substrings](https://github.com/chaudharilalit/DSA_SQL/tree/master/0647-palindromic-substrings) |
 | [0771-jewels-and-stones](https://github.com/chaudharilalit/DSA_SQL/tree/master/0771-jewels-and-stones) |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/chaudharilalit/DSA_SQL/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/chaudharilalit/DSA_SQL/tree/master/0383-ransom-note) |
 | [0594-longest-harmonious-subsequence](https://github.com/chaudharilalit/DSA_SQL/tree/master/0594-longest-harmonious-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/chaudharilalit/DSA_SQL/tree/master/1189-maximum-number-of-balloons) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/chaudharilalit/DSA_SQL/tree/master/3005-count-elements-with-maximum-frequency) |
