@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/chaudharilalit/DSA_SQL/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/chaudharilalit/DSA_SQL/tree/master/0219-contains-duplicate-ii) |
 | [0287-find-the-duplicate-number](https://github.com/chaudharilalit/DSA_SQL/tree/master/0287-find-the-duplicate-number) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/chaudharilalit/DSA_SQL/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/chaudharilalit/DSA_SQL/tree/master/0560-subarray-sum-equals-k) |
 | [0594-longest-harmonious-subsequence](https://github.com/chaudharilalit/DSA_SQL/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/chaudharilalit/DSA_SQL/tree/master/0643-maximum-average-subarray-i) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/chaudharilalit/DSA_SQL/tree/master/0219-contains-duplicate-ii) |
 | [0383-ransom-note](https://github.com/chaudharilalit/DSA_SQL/tree/master/0383-ransom-note) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/chaudharilalit/DSA_SQL/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/chaudharilalit/DSA_SQL/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/chaudharilalit/DSA_SQL/tree/master/0560-subarray-sum-equals-k) |
 | [0594-longest-harmonious-subsequence](https://github.com/chaudharilalit/DSA_SQL/tree/master/0594-longest-harmonious-subsequence) |
 | [0771-jewels-and-stones](https://github.com/chaudharilalit/DSA_SQL/tree/master/0771-jewels-and-stones) |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/chaudharilalit/DSA_SQL/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/chaudharilalit/DSA_SQL/tree/master/0169-majority-element) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/chaudharilalit/DSA_SQL/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/chaudharilalit/DSA_SQL/tree/master/0594-longest-harmonious-subsequence) |
 | [3024-type-of-triangle](https://github.com/chaudharilalit/DSA_SQL/tree/master/3024-type-of-triangle) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chaudharilalit/DSA_SQL/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
